@@ -6,4 +6,4 @@ Independent contractor agreements for Aevyron's open freelance roles.
 - [Designer Contract](Aevyron_Designer_Contract.pdf)
 - [Sales Representative Contract](Aevyron_Sales_Contract.pdf)
 
-See the [roles page](aevyron-hiring.html) for the open positions.
+See the [roles page](index.html) for the open positions.
